@@ -48,8 +48,11 @@ Example layout:
   Floor            Estimated availability Status
   -------------- ------------------------ ----------
   Ground Floor                        75% Good
+  
   First Floor                         50% Moderate
+  
   Second Floor                        20% Low
+  
 
 The figures above are only examples for the dashboard. They are not
 results from a working system.

@@ -22,7 +22,7 @@ areas, and show the estimated availability on a web or mobile dashboard.
 
 How it works:
 
-1.  Image capture - Caeras are placed so they can monitor the
+1.  Image capture - Cameras are placed so they can monitor the
     seating areas.
 2.  Image processing - Images are sent to a central processing
     unit.
